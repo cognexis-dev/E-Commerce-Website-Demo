@@ -1,0 +1,6 @@
+{
+  "name": "RAMVAN NURSERY",
+  "description": "Premium botanical plant nursery offering lush indoor, outdoor, succulents, and flowering plants for healthy green living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
